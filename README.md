@@ -20,7 +20,7 @@ I'm genuinely curious about all corners of software engineering and love learnin
 ### Currently Working On
 
 - **[Nordnet Quantitative Stock Screener](https://github.com/casperkangas/nordnet-scraper)** — Automated Nasdaq Helsinki (OMXH) equity scraper, fundamental scoring pipeline, and [interactive dashboard](https://casperkangas.github.io/nordnet-scraper/) running on GitHub Actions & GitHub Pages.
-- **M.Sc. studies & side projects** — Exploring native macOS development in Swift, automated data pipelines, and applied AI tooling.
+- **M.Sc. studies & side projects** — A secret full-stack project in Kotlin for a native Android app.
 
 *(Check out my pinned repositories below for more of my favorite projects!)*
 
@@ -31,7 +31,7 @@ I'm genuinely curious about all corners of software engineering and love learnin
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | `Python` · `Swift` · `TypeScript` · `JavaScript` · `Java` |
-| **Web & Apps** | `React` · `Vite` · `Node.js` · `Express` · `HTML / CSS` · `macOS (Swift)` |
+| **Web & Apps** | `React` · `Vite` · `Node.js` · `Android (Kotlin)` · `HTML / CSS` · `macOS (Swift)` |
 | **Data & ML** | `Playwright` · `pandas` · `NumPy` · `MongoDB` · `SQLite` · `MLX` |
 | **Tools & CI** | `Git` · `GitHub Actions` · `Docker` · `pytest` · `JUnit` |
 
